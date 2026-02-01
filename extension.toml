@@ -1,0 +1,11 @@
+id = "anchor"
+name = "Anchor"
+description = "Anchor language support for Zed."
+version = "0.1.0"
+schema_version = 1
+authors = ["demurzasty"]
+repository = "https://github.com/anchorlang/anchor-zed"
+
+[grammars.anchor]
+repository = "https://github.com/anchorlang/tree-sitter-anchor"
+commit = "29dd310a54c637f3c0b942323b46ea6ea5b274c7"

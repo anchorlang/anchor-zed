@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+prebuilds/
+target/
+grammars/
+.build/
+
+# Compiled binaries
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+*.obj
+*.lib
+*.exp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
